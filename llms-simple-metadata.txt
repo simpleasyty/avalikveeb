@@ -1,0 +1,53 @@
+# Simple Metadata
+
+- [Simple Metadata vs Communardo Metadata | Simpleasyty](https://simpleasyty.com/compare/simple-metadata-vs-communardo-metadata/): Compare schema-driven page metadata with Communardo’s content categories linked to page templates.
+- [Simple Metadata vs Confluence Page Properties | Simpleasyty](https://simpleasyty.com/compare/simple-metadata-vs-page-properties/): Choose between native content properties and typed metadata when a page’s fields need consistent capture and reporting.
+- [Capture, validate and repair metadata — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/capture-entry/): Fill in a page-level metadata record and understand its compliance state.
+- [Capture metadata on a page — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/capture-macro/): Configure the Simple Metadata macro and collect structured values.
+- [Compliance workflows — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/compliance/): Use schemas, validation, history and reports to collect consistent evidence across Confluence pages.
+- [Create a schema from scratch — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/create-schema-scratch/): Define your own fields in the visual Schema Builder.
+- [Create a schema from a template — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/create-schema-template/): Start with prepared fields, then adapt the schema to your work.
+- [Data residency — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/data-residency/): Where Metadata's Atlassian-hosted app data is located.
+- [Metadata, history and revisions — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/entries-and-history/): Understand live metadata, metadata snapshots and schema versions.
+- [Confluence reference fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-confluence-reference/): Select a page, space or person in Confluence.
+- [Date / Time fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-date-time/): Capture dates, timestamps or times of day.
+- [Email fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-email/): Collect a validated email address.
+- [Field group fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-group/): Organize named subfields inside one nested object.
+- [List fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-list/): Collect several items with one shared item type.
+- [Number fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-number/): Capture measurable values with optional bounds and steps.
+- [Single choice fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-single-choice/): Choose one value from a defined list.
+- [Text fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-text/): Collect names, identifiers and free-form notes.
+- [Schema field types — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-types/): A field-by-field guide to the Simple Metadata Schema Builder.
+- [URL fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-url/): Store a web address or URI with link-friendly display.
+- [Yes / No fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-yes-no/): Capture a true or false answer.
+- [Storage in Forge — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/forge-storage/): See which Metadata records use Forge SQL and which use Forge KVS.
+- [Import and export — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/import-export/): Move schemas and metadata with Simple Metadata packages.
+- [Import a JSON or YAML schema package — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/import-schema-package/): Create schemas from an exported Simple Metadata package.
+- [Indexed fields and filters — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/indexing-and-filters/): Choose which metadata can be filtered in reports.
+- [Install Simple Metadata — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/install/): Install the app from Atlassian Marketplace and open it in Confluence.
+- [Introduction — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/introduction/): Turn Confluence pages into structured, validated, reportable data.
+- [Import Page Properties — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/page-properties/): Bring existing Confluence Page Properties into Simple Metadata with a guided import.
+- [Schema permissions — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/permissions/): Control where schemas can be used and who can fill them in.
+- [Quick start — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/quick-start/): Create a schema, capture metadata on a page, and publish a report.
+- [Schema reconciliation and processes — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/reconciliation/): Apply schema changes responsibly when metadata already exists.
+- [Configure report filters and viewer controls — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/report-filters/): Constrain a report and give readers safe, typed ways to refine it.
+- [Build a Metadata Report — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/report-macro/): Build Confluence reports with metadata, page status, owner, contributors, labels, dates and version. Configure columns and indexed filters.
+- [Retention and deletion — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/retention-and-deletion/): How active metadata, earlier versions and app data are retained.
+- [Runs on Atlassian — Simple Metadata — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/runs-on-atlassian/): Understand how Simple Metadata uses Atlassian Forge for compute and storage, and what to review before installation.
+- [Manage schemas — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/schemas/): Review a schema's fields, access rules and changes after creation.
+- [Security, storage and limits — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/security-and-limits/): Where Simple Metadata stores data and the limits to plan around.
+- [Application Portfolio — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-application-portfolio/): Build a searchable inventory of applications that connects business ownership, technology, cost and lifecycle.
+- [Architecture Decision Record — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-architecture-decision-record/): Keep major technical decisions discoverable as systems and teams change, including decisions that replace earlier ones.
+- [Business Continuity Register — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-business-continuity-register/): Record recovery expectations for critical services and give continuity owners a consistent basis for planning and testing.
+- [Controlled Document — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-controlled-document/): Use one document record across teams to make approvals and review dates traceable even outside a specific framework.
+- [Data Classification — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-data-classification/): Label Confluence content consistently and make ownership, sensitivity and retention visible to the teams handling it.
+- [GDPR Processing Activity — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-gdpr-processing-activity/): Structure a processing-activity record so privacy teams can find ownership, legal basis, data categories and review information.
+- [Information Asset Register — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-information-asset-register/): Inventory important information assets with enough context to assess ownership, sensitivity and review needs.
+- [ISO 27001 Document Control — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-iso-27001-document-control/): Apply a repeatable control record to policies and procedures so reviews, approvals and effective dates are easier to track.
+- [Policy Management — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-policy-management/): Manage policies as a portfolio with clear ownership, approval status and scheduled review, rather than relying on page titles alone.
+- [Security Risk Register — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-security-risk-register/): Give every security risk a consistent record, so teams can compare exposure, assign treatment and revisit it on time.
+- [SOC 2 Evidence Register — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-soc-2-evidence-register/): Keep audit evidence tied to a control, a collection period and the people responsible for collecting and reviewing it.
+- [Third-Party Risk — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-third-party-risk/): Create one view of vendor exposure, security review and renewal so important supplier decisions are easier to follow.
+- [Troubleshoot schemas, filters and reports — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/troubleshooting/): Resolve the most common eligibility, indexing and report-result problems.
+- [Compliance evidence management in Confluence | Simpleasyty](https://simpleasyty.com/solutions/compliance-management/): Organize evidence ownership, review dates and control references with Simple Metadata schemas and reports.
+- [Data governance and asset registers in Confluence | Simpleasyty](https://simpleasyty.com/solutions/data-governance/): Use typed metadata to describe information assets, classification, owners and review dates.

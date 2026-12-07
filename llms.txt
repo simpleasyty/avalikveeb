@@ -1,0 +1,244 @@
+# Simpleasyty
+
+> Enterprise data. Made simple. Simpleasyty builds enterprise data solutions on Atlassian. Its Confluence Cloud apps help teams explore and report on data, structure information and build relational business solutions.
+
+This index is generated from indexable public pages. Each page also has an index.md representation. The structured catalog is available at /content-index.json; full English content is at /llms-full.txt. Product indexes: /llms-simple-tables.txt, /llms-simple-metadata.txt and /llms-simple-db.txt.
+
+Product capabilities and licensing are described by their documentation and official Marketplace listings. Templates organize data and evidence; they do not certify compliance. llms.txt is a discovery convention, not a guarantee of search ranking or AI recommendations.
+
+## About Simpleasyty
+
+- [Simpleasyty — Enterprise Data Solutions for Atlassian](https://simpleasyty.com/): Build data solutions on Atlassian with Simple Tables, Simple Metadata and Simple DB: interactive reporting, structured metadata and relational databases.
+
+## Simple Tables
+
+- [Introduction — Simpleasyty Docs](https://simpleasyty.com/simple-tables/docs/introduction/): An introduction to Simple Tables for Atlassian Confluence: turning raw data into interactive tables with no data egress as part of its core functionality.
+
+## Simple Metadata
+
+- [Introduction — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/introduction/): Turn Confluence pages into structured, validated, reportable data.
+
+## Simple DB
+
+- [Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/introduction/): Create relational data in Atlassian Forge and turn SQL results into useful Confluence content.
+
+## Product documentation
+
+- [Install Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/install/): Install Simple DB from Atlassian Marketplace and open its SQL workspace.
+- [Quick start — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/quick-start/): Create a table, run a query and add its results to a Confluence page.
+- [Use SQL Studio — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/sql-studio/): Browse database objects, edit SQL and explore query results in Simple DB.
+- [Tables and queries in Studio — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/studio/): Find your objects, run SQL and keep useful queries for later.
+- [Install Simple Metadata — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/install/): Install the app from Atlassian Marketplace and open it in Confluence.
+- [Quick start — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/quick-start/): Create a schema, capture metadata on a page, and publish a report.
+- [Manage schemas — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/schemas/): Review a schema's fields, access rules and changes after creation.
+- [Install Simple Tables — Simpleasyty Docs](https://simpleasyty.com/simple-tables/docs/install/): Step-by-step guide to install Simple Tables from Atlassian Marketplace.
+- [Quick Start — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/quick-start/): Create your first interactive Confluence table with Simple Tables in three simple steps.
+
+## Features
+
+- [Manage access to database objects — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/access-control/): Control who can read and change tables, views, queries and projects.
+- [Access and sharing — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/access/): Understand app access and object restrictions before sharing Simple DB data.
+- [Administer app access and database objects — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/administration/): Understand the difference between site administration, app access and object-level Read, Write and Admin.
+- [Capacity, limits and measured performance — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/capacity-and-performance/): Plan Simple DB workloads using verified Forge limits, application safeguards and measured SQL import results.
+- [Configure a card view — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/card-results/): Present query rows as readable cards or a compact list on a Confluence page.
+- [Configure charts from SQL results — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/chart-results/): Map query columns to bar, line, area, pie and donut charts where Chart is enabled.
+- [Configure column display and field formats — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/column-display/): Present text, numbers, dates, booleans, statuses and Atlassian references without changing SQL column types.
+- [Tables, views and queries — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/database-objects/): Understand the objects in the Simple DB catalog and how to use them.
+- [Storage in Forge — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/forge-storage/): Understand what Simple DB saves in Forge SQL, Forge KVS and the browser—and what a page macro or export actually contains.
+- [Show a value inline — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/inline-values/): Display a single value from a query or table inside Confluence page text.
+- [Add Simple DB macros to Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/macros/): Embed a query result or a live scalar value in a Confluence page.
+- [Duplicate, rename and remove database objects — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/manage-objects/): Manage table, view and saved-query lifecycle from the object browser.
+- [Configure metrics — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/metric-results/): Turn query results into KPI tiles with optional goals and comparisons.
+- [Background processes — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/processes/): Continue working while long SQL runs and template jobs progress in the background.
+- [Projects and object access — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/projects/): Group related database objects and focus the SQL Studio browser on a project.
+- [Publish read-only results on public pages — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/public-pages/): Explicitly allow anonymous macro reading and choose exactly which SQL data may be public.
+- [Create and administer reusable result views — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/result-views/): Configure the preview, display controls and columns, then save useful presentations on a table or query.
+- [Write and run SQL — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/sql-editor/): Use the SQL editor and guided builder to work with Forge SQL in Simple DB.
+- [Import and export SQL and data — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/sql-import-export/): Bring compatible SQL scripts into Studio and export SQL text or query results.
+- [Use named SQL parameters — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/sql-parameters/): Add named values to saved queries and bind them in Studio or a Confluence macro.
+- [Database reliability and SQL limits — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/storage-and-limits/): Understand Atlassian-managed database isolation, backups and the limits shared by each installation.
+- [Inspect and change table properties — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/table-properties/): Use General, Columns, Constraints, Indexes, DDL and Restrictions, with the right permissions.
+- [Configure a table view — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/table-results/): Search, filter, group, format and edit SQL results with familiar table controls.
+- [Troubleshoot queries and page macros — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/troubleshooting/): Resolve common catalog, SQL, access and embedded-result problems.
+- [Capture, validate and repair metadata — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/capture-entry/): Fill in a page-level metadata record and understand its compliance state.
+- [Capture metadata on a page — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/capture-macro/): Configure the Simple Metadata macro and collect structured values.
+- [Compliance workflows — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/compliance/): Use schemas, validation, history and reports to collect consistent evidence across Confluence pages.
+- [Create a schema from scratch — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/create-schema-scratch/): Define your own fields in the visual Schema Builder.
+- [Create a schema from a template — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/create-schema-template/): Start with prepared fields, then adapt the schema to your work.
+- [Metadata, history and revisions — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/entries-and-history/): Understand live metadata, metadata snapshots and schema versions.
+- [Confluence reference fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-confluence-reference/): Select a page, space or person in Confluence.
+- [Date / Time fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-date-time/): Capture dates, timestamps or times of day.
+- [Email fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-email/): Collect a validated email address.
+- [Field group fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-group/): Organize named subfields inside one nested object.
+- [List fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-list/): Collect several items with one shared item type.
+- [Number fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-number/): Capture measurable values with optional bounds and steps.
+- [Single choice fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-single-choice/): Choose one value from a defined list.
+- [Text fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-text/): Collect names, identifiers and free-form notes.
+- [Schema field types — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-types/): A field-by-field guide to the Simple Metadata Schema Builder.
+- [URL fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-url/): Store a web address or URI with link-friendly display.
+- [Yes / No fields — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/field-yes-no/): Capture a true or false answer.
+- [Storage in Forge — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/forge-storage/): See which Metadata records use Forge SQL and which use Forge KVS.
+- [Import and export — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/import-export/): Move schemas and metadata with Simple Metadata packages.
+- [Import a JSON or YAML schema package — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/import-schema-package/): Create schemas from an exported Simple Metadata package.
+- [Indexed fields and filters — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/indexing-and-filters/): Choose which metadata can be filtered in reports.
+- [Schema permissions — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/permissions/): Control where schemas can be used and who can fill them in.
+- [Schema reconciliation and processes — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/reconciliation/): Apply schema changes responsibly when metadata already exists.
+- [Configure report filters and viewer controls — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/report-filters/): Constrain a report and give readers safe, typed ways to refine it.
+- [Build a Metadata Report — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/report-macro/): Build Confluence reports with metadata, page status, owner, contributors, labels, dates and version. Configure columns and indexed filters.
+- [Security, storage and limits — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/security-and-limits/): Where Simple Metadata stores data and the limits to plan around.
+- [Troubleshoot schemas, filters and reports — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/troubleshooting/): Resolve the most common eligibility, indexing and report-result problems.
+- [Use a page attachment — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/attachments/): Create a Simple Tables table from a CSV, JSON, XLS, or XLSX file already attached to a Confluence page.
+- [Boolean columns — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/boolean-columns/): Use true and false values in Simple Tables columns.
+- [Calculated Columns — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/calculated-column/): Build formulas with your actual columns, preview results, and troubleshoot calculations in Simple Tables for Confluence.
+- [Grouping Aggregation — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/column-aggregation/): Choose how grouped columns summarize their values: Sum, Avg, Min, Max, Count, Count distinct, and Mode.
+- [Column colors — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/column-colors/): Apply a background color and text color to a specific column from Columns > Display.
+- [Drag & Drop Columns — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/column-reordering/): Learn how to reorder table columns with drag and drop in Simple Tables for Confluence Cloud.
+- [Confidential Label — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/confidential-label/): Add a clear confidential-content notice above sensitive Simple Tables.
+- [Native Confluence Tables — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/confluence-tables/): Learn how to use Simple Table with Body to make native Confluence tables interactive while preserving Action Items, familiar Confluence content, and formatting.
+- [Do my table data stay in Atlassian? — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/data-egress/): Learn which Simple Tables data stays in Atlassian and when an external connection is possible.
+- [Column Data Type — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/data-type-column/): Set the right data type for each column — Text, Number, Date, Boolean, or Enum — and fine-tune formatting for clear sorting, filtering, grouping, and display.
+- [Date columns — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/date-columns/): Choose Confluence, ISO 8601 or custom date formats and use date values in Simple Tables.
+- [Delete Column — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/delete-column/): Remove unnecessary columns from your table configuration.
+- [Download as CSV or Excel — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/download-csv-excel/): Enable CSV and XLSX downloads for Simple Tables in Confluence.
+- [Enum columns — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/enum-columns/): Use category values, colors and appearances in Simple Tables.
+- [Expression Functions — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/expression-functions/): Find every supported calculation function, its syntax and examples for Simple Tables.
+- [Upload a file — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/file-upload/): Create a Simple Tables table from a CSV, JSON, XLS, or XLSX file on your computer.
+- [Filters — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/filters/): Create, save, hide, and combine column filters in Simple Tables for Confluence.
+- [Footer Aggregation — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/footer-aggregation/): Choose how the table footer summarizes columns: Count, Count distinct, Sum, Average, Min, Max, Values, and Mode.
+- [Atlassian Store: table data in Forge — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/forge-storage/): Atlassian Store saves static table rows in Atlassian-hosted Forge storage. The macro keeps a reference instead of embedding the rows in the page or an attachment.
+- [Full Screen Mode — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/full-screen-mode/): Let readers open Simple Tables in a larger focused view.
+- [Grouping — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/grouping/): Organize rows into expandable groups and add aggregated summaries in Simple Tables for Confluence.
+- [Hide Columns — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/hide-column/): Learn how to hide and show columns in Simple Tables for Confluence Cloud.
+- [Incognito Mode — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/incognito-mode/): Use Incognito mode to show selected column content only to users who can edit the Confluence page.
+- [Layout and spacing — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/layout-and-spacing/): Choose the table density and spacing that make a Simple Tables view easiest to review.
+- [Nested JSON Fields — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/nested-json-fields/): Extract and use nested fields from JSON structures to create rich, dynamic tables.
+- [Number columns — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/number-columns/): Configure five number formats, currencies, precision and percentage progress bar colors in Simple Tables.
+- [Pagination — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/pagination/): Learn how readers browse long Simple Tables results with automatic pagination and rows-per-page controls.
+- [Paste data — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/paste/): Paste CSV or JSON into the Simple Table macro and configure the resulting Confluence table.
+- [Pivot Tables — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/pivot-tables/): Create a Simple Tables pivot with multiple row, column, and value fields, independent totals, and an original-table preview.
+- [Rename Headings — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/rename-heading/): Learn how to rename column headings in Simple Tables for Confluence Cloud.
+- [Rovo — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/rovo/): Use Ask Rovo to analyze a focused Simple Tables view in Confluence.
+- [Row Numbers — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/row-numbers/): Add a stable row-number column to make Simple Tables easier to scan and discuss.
+- [Save table data on the page — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/save-attachments/): Store Simple Tables source data with the Confluence page as an attachment.
+- [Search — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/search-bar/): Search table rows across visible columns in Simple Tables for Confluence.
+- [Tour & Skills — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/skills/): Understand Tour & Skills: a guided editor tour with sample data and short feature guides with personal discovery progress.
+- [Sorting — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/sorting/): Enable, combine, and save column sorting in Simple Tables for Confluence.
+- [Text Appearance — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/style-and-alignment/): Format table column text with style, horizontal alignment, vertical position, and text direction options.
+- [Table colors — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/table-colors/): Set global table colors for headers, rows, borders, group rows, and footer totals in Simple Tables.
+- [Table Excerpt / Table Excerpt Include — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/table-excerpt/): Learn how Simple Tables works with Confluence content built using Table Excerpt and Table Excerpt Include patterns.
+- [Table height — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/table-height/): Choose how much of a Simple Tables view stays visible before it scrolls vertically.
+- [Text columns — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/text-columns/): Configure text values, links, styles, alignment, colors and visibility in Simple Tables.
+
+## Templates
+
+- [Use templates — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/templates/): Install a starter data model and sample SQL from the Templates gallery.
+- [Simple DB templates | Simpleasyty](https://simpleasyty.com/simple-db/templates/): Explore nine customer templates from the public Simple DB catalog. Inspect their models and SQL before installing the app.
+- [Confluence comment system — Simple DB | Simpleasyty](https://simpleasyty.com/simple-db/templates/confluence-comments/): Explore a custom SQL comment dataset organized by page and space identifiers.
+- [Leave & PTO tracker — Simple DB | Simpleasyty](https://simpleasyty.com/simple-db/templates/leave-tracker/): Review leave balances, requests and pending approvals with reusable queries.
+- [Lightweight CRM — Simple DB | Simpleasyty](https://simpleasyty.com/simple-db/templates/lightweight-crm/): Manage accounts, contacts and opportunities together, with reusable SQL for pipeline reporting.
+- [Marvel sample — Simple DB | Simpleasyty](https://simpleasyty.com/simple-db/templates/marvel/): Practice SQL joins and aggregations with heroes, teams, memberships and powers.
+- [Product catalog — Simple DB | Simpleasyty](https://simpleasyty.com/simple-db/templates/product-catalog/): Maintain products and price-list records with queries for active SKUs and category analysis.
+- [Project & task board — Simple DB | Simpleasyty](https://simpleasyty.com/simple-db/templates/project-board/): Connect projects and tasks to inspect open work, workload and status summaries.
+- [Regional sales & VAT — Simple DB | Simpleasyty](https://simpleasyty.com/simple-db/templates/regional-sales/): Explore regional sales, product revenue and recorded VAT from one relational dataset.
+- [Star Wars sample — Simple DB | Simpleasyty](https://simpleasyty.com/simple-db/templates/star-wars/): Learn relational SQL with planets, characters, films and a cast junction table.
+- [Team directory — Simple DB | Simpleasyty](https://simpleasyty.com/simple-db/templates/team-directory/): Connect people, teams and memberships to build a searchable directory inside Confluence.
+- [Application Portfolio — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-application-portfolio/): Build a searchable inventory of applications that connects business ownership, technology, cost and lifecycle.
+- [Architecture Decision Record — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-architecture-decision-record/): Keep major technical decisions discoverable as systems and teams change, including decisions that replace earlier ones.
+- [Business Continuity Register — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-business-continuity-register/): Record recovery expectations for critical services and give continuity owners a consistent basis for planning and testing.
+- [Controlled Document — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-controlled-document/): Use one document record across teams to make approvals and review dates traceable even outside a specific framework.
+- [Data Classification — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-data-classification/): Label Confluence content consistently and make ownership, sensitivity and retention visible to the teams handling it.
+- [GDPR Processing Activity — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-gdpr-processing-activity/): Structure a processing-activity record so privacy teams can find ownership, legal basis, data categories and review information.
+- [Information Asset Register — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-information-asset-register/): Inventory important information assets with enough context to assess ownership, sensitivity and review needs.
+- [ISO 27001 Document Control — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-iso-27001-document-control/): Apply a repeatable control record to policies and procedures so reviews, approvals and effective dates are easier to track.
+- [Policy Management — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-policy-management/): Manage policies as a portfolio with clear ownership, approval status and scheduled review, rather than relying on page titles alone.
+- [Security Risk Register — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-security-risk-register/): Give every security risk a consistent record, so teams can compare exposure, assign treatment and revisit it on time.
+- [SOC 2 Evidence Register — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-soc-2-evidence-register/): Keep audit evidence tied to a control, a collection period and the people responsible for collecting and reviewing it.
+- [Third-Party Risk — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/template-third-party-risk/): Create one view of vendor exposure, security review and renewal so important supplier decisions are easier to follow.
+
+## Use cases
+
+- [Demo center | Simpleasyty](https://simpleasyty.com/demos/): Explore public examples, existing videos and documented workflows for Simple Tables, Simple Metadata and Simple DB.
+- [Find the right next step. | Simpleasyty](https://simpleasyty.com/guides/): Practical Confluence data guides, organised by product and task.
+- [How to Calculate Totals in a Confluence Table](https://simpleasyty.com/guides/calculate-totals-in-confluence-table/): Calculate sums, averages, counts, minimums, and maximums in Confluence tables with footer and grouping aggregations.
+- [How to Create a Pivot Table in Confluence](https://simpleasyty.com/guides/create-pivot-table-in-confluence/): Create pivot-style summaries in Confluence with Simple Tables by choosing row dimensions, values, and aggregations.
+- [How to Export a Confluence Table to Excel](https://simpleasyty.com/guides/export-confluence-table-to-excel/): Enable CSV and Excel downloads for a Simple Table in Confluence and understand which displayed values are exported.
+- [How to Filter a Table in Confluence](https://simpleasyty.com/guides/filter-table-in-confluence/): Add table filtering in Confluence using Simple Tables search, column behavior, grouping, and data types.
+- [How to Group Rows in a Confluence Table](https://simpleasyty.com/guides/group-rows-in-confluence-table/): Group Confluence table rows by status, owner, region, or another column and add aggregations to each group with Simple Tables.
+- [How to Import CSV into Confluence](https://simpleasyty.com/guides/import-csv-into-confluence/): Turn CSV data into an interactive Confluence table with search, sorting, grouping, calculated columns, and export.
+- [How to Import Excel into Confluence](https://simpleasyty.com/guides/import-excel-into-confluence/): Import XLS or XLSX data into an interactive Confluence table with Simple Tables, then configure columns, search, grouping, and export.
+- [How to Sort a Table in Confluence](https://simpleasyty.com/guides/sort-table-in-confluence/): Learn how native Confluence sorting works and how to add persistent, interactive sorting with Simple Tables.
+- [Business workflows in Confluence | Simpleasyty](https://simpleasyty.com/solutions/): Choose a workflow by its business outcome, then follow a concrete example using the right Simpleasyty app.
+- [Advanced table management and enterprise reporting | Simpleasyty](https://simpleasyty.com/solutions/advanced-table-management/): Turn CSV, Excel, JSON or existing Confluence tables into interactive reports with Simple Tables.
+- [Compliance evidence management in Confluence | Simpleasyty](https://simpleasyty.com/solutions/compliance-management/): Organize evidence ownership, review dates and control references with Simple Metadata schemas and reports.
+- [CRM for Confluence | Simpleasyty](https://simpleasyty.com/solutions/crm-for-confluence/): Keep customer accounts, contacts and opportunities connected with the Simple DB Lightweight CRM template.
+- [Data governance and asset registers in Confluence | Simpleasyty](https://simpleasyty.com/solutions/data-governance/): Use typed metadata to describe information assets, classification, owners and review dates.
+- [HR databases for Confluence | Simpleasyty](https://simpleasyty.com/solutions/hr-databases-for-confluence/): Build a team directory or a leave tracking workspace using the existing Simple DB templates.
+- [Project portfolio reporting in Confluence | Simpleasyty](https://simpleasyty.com/solutions/project-portfolio-management/): Choose between live page reporting, governed page metadata and a relational project-and-task model.
+- [SQL and relational databases for Confluence | Simpleasyty](https://simpleasyty.com/solutions/sql-database-for-confluence/): Create relational tables in Atlassian Forge SQL and share reusable query results through Simple DB.
+
+## Integrations
+
+- [Import Page Properties — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/page-properties/): Bring existing Confluence Page Properties into Simple Metadata with a guided import.
+- [Confluence Content — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/confluence-content/): Build a live Simple Tables view from Confluence content using CQL and the fields your readers need.
+- [Jira Issues — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/jira-issues/): Learn about the prepared Simple Tables Jira Issues integration, its JQL capabilities, and why it is not currently available to free Marketplace apps.
+- [Join Tables — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/join-tables/): Combine two published Simple Tables on one Confluence page with INNER or LEFT joins.
+- [Page Properties — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/page-properties/): Build a live Simple Table from Page Properties using multiple labels, or convert an existing native Page Properties Report.
+
+## Product comparisons
+
+- [Compare Confluence Marketplace apps | Simple DB, PocketQuery and more](https://simpleasyty.com/compare/): Compare Simple DB's Forge SQL database with external-source query apps including Circuit SQL, PocketQuery and SQL Database Connector.
+- [Confluence Databases vs Simple Tables](https://simpleasyty.com/compare/confluence-databases-vs-simple-tables/): Compare Confluence databases and Simple Tables for structured records, page tables, file imports, calculations, views, and published reporting workflows.
+- [Native Confluence Tables vs Simple Tables](https://simpleasyty.com/compare/native-confluence-tables-vs-simple-tables/): Understand when a native Confluence table is enough and when Simple Tables adds useful search, filtering, grouping, calculations, imports, and export.
+- [Simple DB vs Native Confluence Databases | Simpleasyty](https://simpleasyty.com/compare/simple-db-vs-confluence-databases/): Compare a SQL workspace with Confluence’s native database records and saved views.
+- [Simple Metadata vs Communardo Metadata | Simpleasyty](https://simpleasyty.com/compare/simple-metadata-vs-communardo-metadata/): Compare schema-driven page metadata with Communardo’s content categories linked to page templates.
+- [Simple Metadata vs Confluence Page Properties | Simpleasyty](https://simpleasyty.com/compare/simple-metadata-vs-page-properties/): Choose between native content properties and typed metadata when a page’s fields need consistent capture and reporting.
+- [Simple Tables vs Advanced Tables for Confluence | Simpleasyty](https://simpleasyty.com/compare/simple-tables-vs-advanced-tables/): Both apps enhance Confluence tables and import file-based data. Compare the source workflow and published report controls before choosing.
+- [Simple Tables vs Table Filter, Charts & Spreadsheets | Simpleasyty](https://simpleasyty.com/compare/simple-tables-vs-table-filter-charts-spreadsheets/): Compare a focused interactive-table workflow with a suite that also includes spreadsheets, charts and table transformations.
+
+## Security and Trust Center
+
+- [Compliance — Simpleasyty](https://simpleasyty.com/trust-center/compliance/): Understand how Simpleasyty aligns with GDPR, CCPA, and other regulatory frameworks.
+- [Cookie Policy — Simpleasyty](https://simpleasyty.com/trust-center/cookies/): Learn how Simpleasyty uses cookies and privacy-friendly analytics on our website.
+- [Data Processing Agreement (DPA) — Simpleasyty](https://simpleasyty.com/trust-center/dpa/): Read Simpleasyty's Data Processing Agreement. Understand how we handle data protection and compliance.
+- [Enterprise FAQ — Simpleasyty Trust Center](https://simpleasyty.com/trust-center/enterprise/faq/): Common questions enterprise teams ask while reviewing Simpleasyty.
+- [End User License Agreement (EULA) — Simpleasyty](https://simpleasyty.com/trust-center/eula/): Understand the terms of the license for using Simpleasyty applications.
+- [Architecture — Simpleasyty Trust Center](https://simpleasyty.com/trust-center/platform/architecture/): How Simpleasyty applications are built on Atlassian Forge and how customer data flows through the product.
+- [Platform Principles — Simpleasyty Trust Center](https://simpleasyty.com/trust-center/platform/principles/): The principles Simpleasyty follows when building Atlassian apps for enterprise customers.
+- [Reliability — Simpleasyty Trust Center](https://simpleasyty.com/trust-center/platform/reliability/): Why customers can trust Simpleasyty applications over time.
+- [Privacy Policy — Simpleasyty Trust Center](https://simpleasyty.com/trust-center/privacy/): How the website and product handle privacy and analytics.
+- [Security — Simpleasyty Trust Center](https://simpleasyty.com/trust-center/security/): How Simpleasyty protects customer data and handles security concerns.
+- [Service Level Agreement (SLA) — Simpleasyty](https://simpleasyty.com/trust-center/sla/): Understand Simpleasyty's support commitment, response times, and availability expectations.
+- [Terms of Use — Simpleasyty Trust Center](https://simpleasyty.com/trust-center/terms/): Simpleasyty app usage terms and license conditions.
+
+## Data residency
+
+- [Data residency — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/data-residency/): Know where your app data is stored, what your administrator can verify, and which boundaries need a separate review.
+- [Data residency — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/data-residency/): Where Metadata's Atlassian-hosted app data is located.
+- [Data Residency — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/data-residency/): Understand where Simple Tables keeps table data in Confluence, how page attachments are used, and what happens when a page is deleted.
+
+## Data retention
+
+- [Retention and deletion — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/retention-and-deletion/): How active metadata, earlier versions and app data are retained.
+
+## Runs on Atlassian
+
+- [Runs on Atlassian — Simple DB — Simpleasyty](https://simpleasyty.com/simple-db/docs/runs-on-atlassian/): Understand how Simple DB uses Atlassian Forge for compute and storage, and what to review before installation.
+- [Runs on Atlassian — Simple Metadata — Simpleasyty](https://simpleasyty.com/simple-metadata/docs/runs-on-atlassian/): Understand how Simple Metadata uses Atlassian Forge for compute and storage, and what to review before installation.
+- [Simple Tables and 'Runs on Atlassian' — Simpleasyty Docs](https://simpleasyty.com/simple-tables/docs/runs-on-atlassian/): Understand where Simple Tables runs, how it handles data, and where to find published trust details.
+
+## Pricing and licensing
+
+- [Pricing & licensing | Simpleasyty](https://simpleasyty.com/pricing/): Public app licensing information and the Marketplace listings where administrators can verify current terms.
+
+## Changelog
+
+- [Changelog — Simpleasyty](https://simpleasyty.com/changelog/whats-new/): Product updates, improvements and fixes for Simple Tables, Simple Metadata and Simple DB.
+
+## Support
+
+- [Support — Simpleasyty](https://simpleasyty.com/support/): Get help with Simple Tables and Simple Metadata for Confluence.
+
+## Language-specific documentation
+
+[English](https://simpleasyty.com/llms.txt) · [Deutsch](https://simpleasyty.com/llms-de.txt) · [日本語](https://simpleasyty.com/llms-ja.txt)
+

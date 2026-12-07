@@ -1,0 +1,57 @@
+# Simple Tables
+
+- [Native Confluence Tables vs Simple Tables](https://simpleasyty.com/compare/native-confluence-tables-vs-simple-tables/): Understand when a native Confluence table is enough and when Simple Tables adds useful search, filtering, grouping, calculations, imports, and export.
+- [Simple Tables vs Advanced Tables for Confluence | Simpleasyty](https://simpleasyty.com/compare/simple-tables-vs-advanced-tables/): Both apps enhance Confluence tables and import file-based data. Compare the source workflow and published report controls before choosing.
+- [Simple Tables vs Table Filter, Charts & Spreadsheets | Simpleasyty](https://simpleasyty.com/compare/simple-tables-vs-table-filter-charts-spreadsheets/): Compare a focused interactive-table workflow with a suite that also includes spreadsheets, charts and table transformations.
+- [Use a page attachment — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/attachments/): Create a Simple Tables table from a CSV, JSON, XLS, or XLSX file already attached to a Confluence page.
+- [Boolean columns — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/boolean-columns/): Use true and false values in Simple Tables columns.
+- [Calculated Columns — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/calculated-column/): Build formulas with your actual columns, preview results, and troubleshoot calculations in Simple Tables for Confluence.
+- [Grouping Aggregation — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/column-aggregation/): Choose how grouped columns summarize their values: Sum, Avg, Min, Max, Count, Count distinct, and Mode.
+- [Column colors — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/column-colors/): Apply a background color and text color to a specific column from Columns > Display.
+- [Drag & Drop Columns — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/column-reordering/): Learn how to reorder table columns with drag and drop in Simple Tables for Confluence Cloud.
+- [Confidential Label — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/confidential-label/): Add a clear confidential-content notice above sensitive Simple Tables.
+- [Confluence Content — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/confluence-content/): Build a live Simple Tables view from Confluence content using CQL and the fields your readers need.
+- [Native Confluence Tables — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/confluence-tables/): Learn how to use Simple Table with Body to make native Confluence tables interactive while preserving Action Items, familiar Confluence content, and formatting.
+- [Do my table data stay in Atlassian? — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/data-egress/): Learn which Simple Tables data stays in Atlassian and when an external connection is possible.
+- [Data Residency — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/data-residency/): Understand where Simple Tables keeps table data in Confluence, how page attachments are used, and what happens when a page is deleted.
+- [Column Data Type — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/data-type-column/): Set the right data type for each column — Text, Number, Date, Boolean, or Enum — and fine-tune formatting for clear sorting, filtering, grouping, and display.
+- [Date columns — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/date-columns/): Choose Confluence, ISO 8601 or custom date formats and use date values in Simple Tables.
+- [Delete Column — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/delete-column/): Remove unnecessary columns from your table configuration.
+- [Download as CSV or Excel — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/download-csv-excel/): Enable CSV and XLSX downloads for Simple Tables in Confluence.
+- [Enum columns — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/enum-columns/): Use category values, colors and appearances in Simple Tables.
+- [Expression Functions — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/expression-functions/): Find every supported calculation function, its syntax and examples for Simple Tables.
+- [Upload a file — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/file-upload/): Create a Simple Tables table from a CSV, JSON, XLS, or XLSX file on your computer.
+- [Filters — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/filters/): Create, save, hide, and combine column filters in Simple Tables for Confluence.
+- [Footer Aggregation — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/footer-aggregation/): Choose how the table footer summarizes columns: Count, Count distinct, Sum, Average, Min, Max, Values, and Mode.
+- [Atlassian Store: table data in Forge — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/forge-storage/): Atlassian Store saves static table rows in Atlassian-hosted Forge storage. The macro keeps a reference instead of embedding the rows in the page or an attachment.
+- [Full Screen Mode — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/full-screen-mode/): Let readers open Simple Tables in a larger focused view.
+- [Grouping — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/grouping/): Organize rows into expandable groups and add aggregated summaries in Simple Tables for Confluence.
+- [Hide Columns — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/hide-column/): Learn how to hide and show columns in Simple Tables for Confluence Cloud.
+- [Incognito Mode — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/incognito-mode/): Use Incognito mode to show selected column content only to users who can edit the Confluence page.
+- [Install Simple Tables — Simpleasyty Docs](https://simpleasyty.com/simple-tables/docs/install/): Step-by-step guide to install Simple Tables from Atlassian Marketplace.
+- [Introduction — Simpleasyty Docs](https://simpleasyty.com/simple-tables/docs/introduction/): An introduction to Simple Tables for Atlassian Confluence: turning raw data into interactive tables with no data egress as part of its core functionality.
+- [Jira Issues — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/jira-issues/): Learn about the prepared Simple Tables Jira Issues integration, its JQL capabilities, and why it is not currently available to free Marketplace apps.
+- [Join Tables — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/join-tables/): Combine two published Simple Tables on one Confluence page with INNER or LEFT joins.
+- [Layout and spacing — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/layout-and-spacing/): Choose the table density and spacing that make a Simple Tables view easiest to review.
+- [Nested JSON Fields — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/nested-json-fields/): Extract and use nested fields from JSON structures to create rich, dynamic tables.
+- [Number columns — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/number-columns/): Configure five number formats, currencies, precision and percentage progress bar colors in Simple Tables.
+- [Page Properties — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/page-properties/): Build a live Simple Table from Page Properties using multiple labels, or convert an existing native Page Properties Report.
+- [Pagination — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/pagination/): Learn how readers browse long Simple Tables results with automatic pagination and rows-per-page controls.
+- [Paste data — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/paste/): Paste CSV or JSON into the Simple Table macro and configure the resulting Confluence table.
+- [Pivot Tables — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/pivot-tables/): Create a Simple Tables pivot with multiple row, column, and value fields, independent totals, and an original-table preview.
+- [Quick Start — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/quick-start/): Create your first interactive Confluence table with Simple Tables in three simple steps.
+- [Rename Headings — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/rename-heading/): Learn how to rename column headings in Simple Tables for Confluence Cloud.
+- [Rovo — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/rovo/): Use Ask Rovo to analyze a focused Simple Tables view in Confluence.
+- [Row Numbers — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/row-numbers/): Add a stable row-number column to make Simple Tables easier to scan and discuss.
+- [Simple Tables and 'Runs on Atlassian' — Simpleasyty Docs](https://simpleasyty.com/simple-tables/docs/runs-on-atlassian/): Understand where Simple Tables runs, how it handles data, and where to find published trust details.
+- [Save table data on the page — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/save-attachments/): Store Simple Tables source data with the Confluence page as an attachment.
+- [Search — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/search-bar/): Search table rows across visible columns in Simple Tables for Confluence.
+- [Tour & Skills — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/skills/): Understand Tour & Skills: a guided editor tour with sample data and short feature guides with personal discovery progress.
+- [Sorting — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/sorting/): Enable, combine, and save column sorting in Simple Tables for Confluence.
+- [Text Appearance — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/style-and-alignment/): Format table column text with style, horizontal alignment, vertical position, and text direction options.
+- [Table colors — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/table-colors/): Set global table colors for headers, rows, borders, group rows, and footer totals in Simple Tables.
+- [Table Excerpt / Table Excerpt Include — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/table-excerpt/): Learn how Simple Tables works with Confluence content built using Table Excerpt and Table Excerpt Include patterns.
+- [Table height — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/table-height/): Choose how much of a Simple Tables view stays visible before it scrolls vertically.
+- [Text columns — Simple Tables Docs](https://simpleasyty.com/simple-tables/docs/text-columns/): Configure text values, links, styles, alignment, colors and visibility in Simple Tables.
+- [Advanced table management and enterprise reporting | Simpleasyty](https://simpleasyty.com/solutions/advanced-table-management/): Turn CSV, Excel, JSON or existing Confluence tables into interactive reports with Simple Tables.
+- [Project portfolio reporting in Confluence | Simpleasyty](https://simpleasyty.com/solutions/project-portfolio-management/): Choose between live page reporting, governed page metadata and a relational project-and-task model.

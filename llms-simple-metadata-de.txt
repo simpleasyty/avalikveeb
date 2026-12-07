@@ -1,0 +1,53 @@
+# Simple Metadata
+
+- [Simple Metadata vs. Communardo Metadata | Simpleasyty](https://simpleasyty.com/de/compare/simple-metadata-vs-communardo-metadata/): Vergleichen Sie schemagesteuerte Seitenmetadaten mit Communardos Inhaltskategorien an Seitenvorlagen.
+- [Simple Metadata vs. Confluence Page Properties | Simpleasyty](https://simpleasyty.com/de/compare/simple-metadata-vs-page-properties/): Wählen Sie zwischen nativen Inhaltseigenschaften und typisierten Metadaten für einheitliche Erfassung und Berichte.
+- [Metadaten erfassen, validieren und reparieren — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/capture-entry/): Erfassen Sie Metadaten auf einer Seite und prüfen Sie ihren Konformitätsstatus.
+- [Metadaten auf einer Seite erfassen — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/capture-macro/): Konfigurieren Sie das Simple-Metadata-Makro und sammeln Sie strukturierte Werte.
+- [Compliance-Workflows — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/compliance/): Mit Schemata, Validierung, Verlauf und Berichten konsistente Nachweise auf Confluence-Seiten erfassen.
+- [Schema von Grund auf erstellen — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/create-schema-scratch/): Eigene Felder im visuellen Schema Builder definieren.
+- [Schema aus einer Vorlage erstellen — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/create-schema-template/): Mit vorbereiteten Feldern beginnen und das Schema anpassen.
+- [Datenresidenz — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/data-residency/): Wo Atlassian-gehostete App-Daten von Metadata liegen.
+- [Metadaten, Verlauf und Revisionen — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/entries-and-history/): Verstehen Sie Live-Metadaten, Metadaten-Snapshots und Schemaversionen.
+- [Confluence-Referenzfelder — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/field-confluence-reference/): Confluence-Seite, Bereich oder Person auswählen.
+- [Datums- und Zeitfelder — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/field-date-time/): Daten, Zeitstempel oder Uhrzeiten erfassen.
+- [E-Mail-Felder — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/field-email/): Eine validierte E-Mail-Adresse erfassen.
+- [Feldgruppen — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/field-group/): Benannte Unterfelder in einem verschachtelten Objekt ordnen.
+- [Listenfelder — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/field-list/): Mehrere Elemente mit einem gemeinsamen Elementtyp erfassen.
+- [Zahlenfelder — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/field-number/): Messwerte mit optionalen Grenzen und Schritten erfassen.
+- [Einzelauswahlfelder — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/field-single-choice/): Einen Wert aus einer festen Liste auswählen.
+- [Textfelder — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/field-text/): Namen, Kennungen und freie Notizen erfassen.
+- [Schema-Feldtypen — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/field-types/): Alle Feldtypen des Simple Metadata Schema Builder einzeln erklärt.
+- [URL-Felder — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/field-url/): Webadressen oder URIs mit Linkdarstellung speichern.
+- [Ja/Nein-Felder — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/field-yes-no/): Eine Antwort als wahr oder falsch erfassen.
+- [Speicherung in Forge — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/forge-storage/): Welche Metadata-Daten Forge SQL und Forge KVS verwenden.
+- [Import und Export — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/import-export/): Verschieben Sie Schemata und Metadaten mit Simple-Metadata-Paketen.
+- [JSON- oder YAML-Schemapaket importieren — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/import-schema-package/): Schemata aus einem exportierten Simple-Metadata-Paket erstellen.
+- [Indexierte Felder und Filter — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/indexing-and-filters/): Wählen Sie, welche Metadaten in Berichten gefiltert werden können.
+- [Simple Metadata installieren — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/install/): Installieren Sie die App über den Atlassian Marketplace und öffnen Sie sie in Confluence.
+- [Einführung — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/introduction/): Machen Sie aus Confluence-Seiten strukturierte, validierte und berichtsfähige Daten.
+- [Page Properties importieren — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/page-properties/): Übernehmen Sie vorhandene Confluence Page Properties mit einem geführten Import in Simple Metadata.
+- [Schema-Berechtigungen — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/permissions/): Steuern Sie, wo Schemata verwendet werden können und wer sie ausfüllen darf.
+- [Schnellstart — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/quick-start/): Erstellen Sie ein Schema, erfassen Sie Metadaten auf einer Seite und veröffentlichen Sie einen Bericht.
+- [Schemaabgleich und Prozesse — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/reconciliation/): Wenden Sie Schemaänderungen verantwortungsvoll an, wenn bereits Metadaten existieren.
+- [Berichtsfilter und Steuerelemente konfigurieren — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/report-filters/): Begrenzen Sie einen Bericht und geben Sie Leser:innen sichere, typisierte Filter.
+- [Metadata Report erstellen — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/report-macro/): Erstellen Sie Confluence-Berichte mit Metadaten, Seitenstatus, Verantwortlichen, Mitwirkenden, Labels, Datumsangaben und Version.
+- [Aufbewahrung und Löschung — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/retention-and-deletion/): Wie aktuelle Metadaten, frühere Versionen und App-Daten aufbewahrt werden.
+- [Läuft auf Atlassian — Simple Metadata — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/runs-on-atlassian/): Erfahren Sie, wie Simple Metadata Atlassian Forge für Rechenleistung und Speicher nutzt und was vor der Installation zu prüfen ist.
+- [Schemata verwalten — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/schemas/): Prüfen Sie nach dem Erstellen Felder, Zugriffsregeln und Änderungen eines Schemas.
+- [Sicherheit, Speicherung und Grenzen — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/security-and-limits/): Erfahren Sie, wo Simple Metadata Daten speichert und welche Grenzen zu berücksichtigen sind.
+- [Anwendungsportfolio — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/template-application-portfolio/): Erstellen Sie ein durchsuchbares Anwendungsverzeichnis mit fachlicher und technischer Zuständigkeit, Kosten und Lebenszyklus.
+- [Architekturentscheidung — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/template-architecture-decision-record/): Halten Sie wichtige technische Entscheidungen auffindbar, auch wenn Systeme oder Teams wechseln.
+- [Register für Geschäftskontinuität — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/template-business-continuity-register/): Dokumentieren Sie Wiederherstellungsziele kritischer Dienste und machen Sie Planung und Tests nachvollziehbar.
+- [Gelenktes Dokument — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/template-controlled-document/): Machen Sie Freigaben und Prüftermine teamübergreifend nachvollziehbar, auch ohne Bezug auf eine bestimmte Norm.
+- [Datenklassifizierung — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/template-data-classification/): Kennzeichnen Sie Confluence-Inhalte einheitlich und machen Sie Eigentümerschaft, Sensibilität und Aufbewahrung sichtbar.
+- [DSGVO-Verarbeitungstätigkeit — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/template-gdpr-processing-activity/): Strukturieren Sie Angaben zu Verantwortlichkeit, Rechtsgrundlage, Datenkategorien und Prüfung einer Verarbeitung.
+- [Register für Informationswerte — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/template-information-asset-register/): Erfassen Sie wichtige Informationswerte mit Eigentümerschaft, Schutzbedarf und Prüfbedarf.
+- [ISO 27001: Dokumentenlenkung — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/template-iso-27001-document-control/): Versehen Sie Richtlinien und Verfahren mit einheitlichen Angaben zu Zuständigkeit, Freigabe und Prüfung.
+- [Richtlinienverwaltung — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/template-policy-management/): Verwalten Sie Richtlinien mit klarer Zuständigkeit, Freigabe und regelmäßiger Überprüfung.
+- [Register für Sicherheitsrisiken — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/template-security-risk-register/): Erfassen Sie Sicherheitsrisiken einheitlich, damit Teams Risiken vergleichen, Maßnahmen zuweisen und rechtzeitig erneut prüfen können.
+- [SOC 2: Evidenzregister — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/template-soc-2-evidence-register/): Ordnen Sie Prüfungsnachweise einer Kontrolle, einem Zeitraum und den beteiligten Personen zu.
+- [Risiken durch Drittanbieter — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/template-third-party-risk/): Behalten Sie Anbieterzugriff, Sicherheitsprüfung und Vertragsverlängerung in einem Datensatz im Blick.
+- [Schemata, Filter und Berichte beheben — Simpleasyty](https://simpleasyty.com/de/simple-metadata/docs/troubleshooting/): Prüfen Sie die häufigsten Probleme bei Berechtigungen, Indexierung und Berichtergebnissen.
+- [Compliance-Nachweise in Confluence verwalten | Simpleasyty](https://simpleasyty.com/de/solutions/compliance-management/): Organisieren Sie Verantwortliche, Prüftermine und Kontrollreferenzen mit Simple-Metadata-Schemata und Berichten.
+- [Data Governance und Anlagenregister in Confluence | Simpleasyty](https://simpleasyty.com/de/solutions/data-governance/): Beschreiben Sie Informationswerte, Klassifizierung, Verantwortliche und Prüftermine mit typisierten Metadaten.

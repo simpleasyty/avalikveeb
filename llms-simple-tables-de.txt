@@ -1,0 +1,57 @@
+# Simple Tables
+
+- [Native Confluence-Tabellen vs. Simple Tables](https://simpleasyty.com/de/compare/native-confluence-tables-vs-simple-tables/): Erfahren Sie, wann eine native Confluence-Tabelle genügt und wann Simple Tables Suche, Filter, Gruppierung, Berechnungen, Importe und Exporte ergänzt.
+- [Simple Tables vs. Advanced Tables für Confluence | Simpleasyty](https://simpleasyty.com/de/compare/simple-tables-vs-advanced-tables/): Beide Apps erweitern Confluence-Tabellen und importieren dateibasierte Daten. Vergleichen Sie Quellen und Bedienung veröffentlichter Berichte.
+- [Simple Tables vs. Table Filter, Charts & Spreadsheets | Simpleasyty](https://simpleasyty.com/de/compare/simple-tables-vs-table-filter-charts-spreadsheets/): Vergleichen Sie einen fokussierten interaktiven Tabellenablauf mit einer Suite für Tabellenkalkulation, Diagramme und Transformationen.
+- [Seitenanhang verwenden — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/attachments/): Dokumentation zu Seitenanhang verwenden in Simple Tables für Confluence Cloud.
+- [Boolean-Spalten — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/boolean-columns/): Boolean-Spalten für Wahr/Falsch-Werte in Simple Tables verwenden.
+- [Berechnete Spalte — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/calculated-column/): Berechnete Werte mit Ausdrücken in Simple Tables erstellen.
+- [Gruppierungsaggregation — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/column-aggregation/): Zusammenfassungen für gruppierte Zeilen konfigurieren.
+- [Spaltenfarben — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/column-colors/): Werte mit Farben und Schwellenwerten lesbar machen.
+- [Neu anordnen — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/column-reordering/): Spalten in die gewünschte Reihenfolge bringen.
+- [Vertraulichkeitskennzeichnung — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/confidential-label/): Eine sichtbare Kennzeichnung für sensible Tabellen anzeigen.
+- [Confluence-Inhalte — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/confluence-content/): Live-Tabellen aus Confluence-Inhalten erstellen.
+- [Native Confluence-Tabellen — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/confluence-tables/): Bestehende Confluence-Tabellen mit Simple Tables erweitern.
+- [Kein Datenabfluss — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/data-egress/): Wie Simple Tables mit Kundendaten umgeht.
+- [Datenresidenz — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/data-residency/): Informationen zur Datenverarbeitung und -speicherung.
+- [Datentyp — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/data-type-column/): Spaltentypen, Erkennung und Anzeige konfigurieren.
+- [Datumsspalten — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/date-columns/): Datumsspalten und Datumsformate in Simple Tables konfigurieren.
+- [Spalte löschen — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/delete-column/): Nicht benötigte Spalten aus der Konfiguration entfernen.
+- [Tabelle herunterladen — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/download-csv-excel/): Tabellendaten als CSV oder Excel exportieren.
+- [Enum-Spalten — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/enum-columns/): Enum-Werte, Farben und Darstellung in Simple Tables konfigurieren.
+- [Ausdrucksfunktionen — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/expression-functions/): Verfügbare Funktionen für berechnete Spalten.
+- [Datei hochladen — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/file-upload/): Dokumentation zu Datei hochladen in Simple Tables für Confluence Cloud.
+- [Filter — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/filters/): Spaltenfilter in Simple Tables erstellen, speichern, ausblenden und kombinieren.
+- [Fußzeilenaggregation — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/footer-aggregation/): Zusammenfassungen am Ende der Tabelle anzeigen.
+- [Atlassian Store: Tabellendaten in Forge — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/forge-storage/): Atlassian Store speichert statische Tabellenzeilen im Atlassian-gehosteten Forge-Speicher. Das Makro behält eine Referenz, statt die Zeilen in die Seite oder einen Anhang einzubetten.
+- [Vollbildmodus — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/full-screen-mode/): Tabellen im Vollbildmodus anzeigen.
+- [Gruppierung — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/grouping/): Zeilen nach gemeinsamen Werten gruppieren.
+- [Ausblenden — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/hide-column/): Spalten aus der sichtbaren Tabelle ausblenden.
+- [Inkognito-Modus — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/incognito-mode/): Editor-Daten vor Lesern schützen.
+- [App installieren — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/install/): Simple Tables in Confluence Cloud installieren.
+- [Einführung — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/introduction/): Einführung in Simple Tables für Atlassian Confluence.
+- [Jira-Vorgänge — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/jira-issues/): Erfahren Sie mehr über die vorbereitete Jira-Integration von Simple Tables, ihre JQL-Funktionen und warum sie für eine kostenlose Marketplace-App noch nicht verfügbar ist.
+- [Tabellen verbinden — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/join-tables/): Zwei veröffentlichte Simple Tables auf derselben Confluence-Seite mit INNER oder LEFT Join verbinden.
+- [Layout und Abstände — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/layout-and-spacing/): Dichte und Layout der Tabelle anpassen.
+- [Verschachtelte JSON-Felder — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/nested-json-fields/): Felder aus verschachtelten JSON-Daten verwenden.
+- [Zahlenspalten — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/number-columns/): Zahlen, Währungen, Prozentwerte und farbige Fortschrittsbalken in Simple Tables konfigurieren.
+- [Seiteneigenschaften — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/page-properties/): Daten aus Page-Properties-Makros in einer Live-Tabelle sammeln.
+- [Seitennummerierung — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/pagination/): Große Tabellen seitenweise anzeigen.
+- [Daten einfügen — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/paste/): Dokumentation zu Daten einfügen in Simple Tables für Confluence Cloud.
+- [Pivot-Tabellen — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/pivot-tables/): Daten mit mehreren Zeilen-, Spalten- und Wertefeldern, separaten Summen und Quellvorschau zusammenfassen.
+- [Schnellstart — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/quick-start/): In wenigen Schritten eine interaktive Tabelle erstellen.
+- [Überschrift umbenennen — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/rename-heading/): Sichtbare Spaltenüberschriften anpassen.
+- [Rovo — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/rovo/): Simple Tables im Zusammenhang mit Atlassian Rovo.
+- [Zeilennummern — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/row-numbers/): Zeilennummern in der Tabelle ein- oder ausblenden.
+- [Läuft auf Atlassian — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/runs-on-atlassian/): Wie die App innerhalb der Atlassian-Plattform ausgeführt wird.
+- [Tabellendaten auf der Seite speichern — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/save-attachments/): Tabellendaten mit der Confluence-Seite als Anhang speichern.
+- [Suche — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/search-bar/): Die tabellenweite Suche verwenden.
+- [Tour & Skills — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/skills/): Tour & Skills kennenlernen: eine Editor-Tour mit Beispieldaten und kurze Funktionsanleitungen mit persönlichem Fortschritt.
+- [Sortierung — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/sorting/): Zeilen nach einer oder mehreren Spalten sortieren.
+- [Textdarstellung — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/style-and-alignment/): Ausrichtung und Stil von Spaltenwerten festlegen.
+- [Tabellenfarben — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/table-colors/): Farben für die gesamte Tabelle konfigurieren.
+- [Tabellenauszug / Einbinden — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/table-excerpt/): Wiederverwendbare Confluence-Tabellen mit Simple Tables verwenden.
+- [Tabellenhöhe — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/table-height/): Die vertikale Größe einer Tabelle steuern.
+- [Textspalten — Simple Tables (Deutsch)](https://simpleasyty.com/de/simple-tables/docs/text-columns/): Textspalten und Linkverhalten in Simple Tables konfigurieren.
+- [Erweiterte Tabellenverwaltung und Unternehmensberichte | Simpleasyty](https://simpleasyty.com/de/solutions/advanced-table-management/): Machen Sie CSV, Excel, JSON oder vorhandene Confluence-Tabellen mit Simple Tables zu interaktiven Berichten.
+- [Projektportfolio-Berichte in Confluence | Simpleasyty](https://simpleasyty.com/de/solutions/project-portfolio-management/): Wählen Sie zwischen Live-Seitenberichten, gesteuerten Seitenmetadaten und einem relationalen Projekt-Aufgaben-Modell.

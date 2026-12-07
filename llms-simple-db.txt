@@ -1,0 +1,48 @@
+# Simple DB
+
+- [Simple DB vs Native Confluence Databases | Simpleasyty](https://simpleasyty.com/compare/simple-db-vs-confluence-databases/): Compare a SQL workspace with Confluence’s native database records and saved views.
+- [Manage access to database objects — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/access-control/): Control who can read and change tables, views, queries and projects.
+- [Access and sharing — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/access/): Understand app access and object restrictions before sharing Simple DB data.
+- [Administer app access and database objects — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/administration/): Understand the difference between site administration, app access and object-level Read, Write and Admin.
+- [Capacity, limits and measured performance — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/capacity-and-performance/): Plan Simple DB workloads using verified Forge limits, application safeguards and measured SQL import results.
+- [Configure a card view — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/card-results/): Present query rows as readable cards or a compact list on a Confluence page.
+- [Configure charts from SQL results — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/chart-results/): Map query columns to bar, line, area, pie and donut charts where Chart is enabled.
+- [Configure column display and field formats — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/column-display/): Present text, numbers, dates, booleans, statuses and Atlassian references without changing SQL column types.
+- [Data residency — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/data-residency/): Know where your app data is stored, what your administrator can verify, and which boundaries need a separate review.
+- [Tables, views and queries — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/database-objects/): Understand the objects in the Simple DB catalog and how to use them.
+- [Storage in Forge — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/forge-storage/): Understand what Simple DB saves in Forge SQL, Forge KVS and the browser—and what a page macro or export actually contains.
+- [Show a value inline — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/inline-values/): Display a single value from a query or table inside Confluence page text.
+- [Install Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/install/): Install Simple DB from Atlassian Marketplace and open its SQL workspace.
+- [Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/introduction/): Create relational data in Atlassian Forge and turn SQL results into useful Confluence content.
+- [Add Simple DB macros to Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/macros/): Embed a query result or a live scalar value in a Confluence page.
+- [Duplicate, rename and remove database objects — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/manage-objects/): Manage table, view and saved-query lifecycle from the object browser.
+- [Configure metrics — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/metric-results/): Turn query results into KPI tiles with optional goals and comparisons.
+- [Background processes — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/processes/): Continue working while long SQL runs and template jobs progress in the background.
+- [Projects and object access — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/projects/): Group related database objects and focus the SQL Studio browser on a project.
+- [Publish read-only results on public pages — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/public-pages/): Explicitly allow anonymous macro reading and choose exactly which SQL data may be public.
+- [Quick start — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/quick-start/): Create a table, run a query and add its results to a Confluence page.
+- [Create and administer reusable result views — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/result-views/): Configure the preview, display controls and columns, then save useful presentations on a table or query.
+- [Runs on Atlassian — Simple DB — Simpleasyty](https://simpleasyty.com/simple-db/docs/runs-on-atlassian/): Understand how Simple DB uses Atlassian Forge for compute and storage, and what to review before installation.
+- [Write and run SQL — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/sql-editor/): Use the SQL editor and guided builder to work with Forge SQL in Simple DB.
+- [Import and export SQL and data — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/sql-import-export/): Bring compatible SQL scripts into Studio and export SQL text or query results.
+- [Use named SQL parameters — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/sql-parameters/): Add named values to saved queries and bind them in Studio or a Confluence macro.
+- [Use SQL Studio — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/sql-studio/): Browse database objects, edit SQL and explore query results in Simple DB.
+- [Database reliability and SQL limits — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/storage-and-limits/): Understand Atlassian-managed database isolation, backups and the limits shared by each installation.
+- [Tables and queries in Studio — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/studio/): Find your objects, run SQL and keep useful queries for later.
+- [Inspect and change table properties — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/table-properties/): Use General, Columns, Constraints, Indexes, DDL and Restrictions, with the right permissions.
+- [Configure a table view — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/table-results/): Search, filter, group, format and edit SQL results with familiar table controls.
+- [Use templates — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/templates/): Install a starter data model and sample SQL from the Templates gallery.
+- [Troubleshoot queries and page macros — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/simple-db/docs/troubleshooting/): Resolve common catalog, SQL, access and embedded-result problems.
+- [Simple DB templates | Simpleasyty](https://simpleasyty.com/simple-db/templates/): Explore nine customer templates from the public Simple DB catalog. Inspect their models and SQL before installing the app.
+- [Confluence comment system — Simple DB | Simpleasyty](https://simpleasyty.com/simple-db/templates/confluence-comments/): Explore a custom SQL comment dataset organized by page and space identifiers.
+- [Leave & PTO tracker — Simple DB | Simpleasyty](https://simpleasyty.com/simple-db/templates/leave-tracker/): Review leave balances, requests and pending approvals with reusable queries.
+- [Lightweight CRM — Simple DB | Simpleasyty](https://simpleasyty.com/simple-db/templates/lightweight-crm/): Manage accounts, contacts and opportunities together, with reusable SQL for pipeline reporting.
+- [Marvel sample — Simple DB | Simpleasyty](https://simpleasyty.com/simple-db/templates/marvel/): Practice SQL joins and aggregations with heroes, teams, memberships and powers.
+- [Product catalog — Simple DB | Simpleasyty](https://simpleasyty.com/simple-db/templates/product-catalog/): Maintain products and price-list records with queries for active SKUs and category analysis.
+- [Project & task board — Simple DB | Simpleasyty](https://simpleasyty.com/simple-db/templates/project-board/): Connect projects and tasks to inspect open work, workload and status summaries.
+- [Regional sales & VAT — Simple DB | Simpleasyty](https://simpleasyty.com/simple-db/templates/regional-sales/): Explore regional sales, product revenue and recorded VAT from one relational dataset.
+- [Star Wars sample — Simple DB | Simpleasyty](https://simpleasyty.com/simple-db/templates/star-wars/): Learn relational SQL with planets, characters, films and a cast junction table.
+- [Team directory — Simple DB | Simpleasyty](https://simpleasyty.com/simple-db/templates/team-directory/): Connect people, teams and memberships to build a searchable directory inside Confluence.
+- [CRM for Confluence | Simpleasyty](https://simpleasyty.com/solutions/crm-for-confluence/): Keep customer accounts, contacts and opportunities connected with the Simple DB Lightweight CRM template.
+- [HR databases for Confluence | Simpleasyty](https://simpleasyty.com/solutions/hr-databases-for-confluence/): Build a team directory or a leave tracking workspace using the existing Simple DB templates.
+- [SQL and relational databases for Confluence | Simpleasyty](https://simpleasyty.com/solutions/sql-database-for-confluence/): Create relational tables in Atlassian Forge SQL and share reusable query results through Simple DB.
