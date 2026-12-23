@@ -1,0 +1,96 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Install Counter</title><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/simpleasyty-favicon.svg" type="image/svg+xml"></head><body class="flex min-h-screen flex-col bg-neutral-50 text-neutral-900"><main class="site-container flex-1 py-16"><section id="counter" data-url="https://raw.githubusercontent.com/simpleasyty/simpleasyty-metrics/main/installs.json" class="p-8 text-center bg-white shadow rounded-2xl"><h1 class="text-2xl font-semibold">Active installs</h1><p id="value" class="mt-4 text-6xl font-bold tracking-tight tabular-nums">—</p><p id="delta" class="mt-1 text-sm text-green-600"></p><p id="updated" class="mt-2 text-sm text-neutral-500">Loading…</p><div class="flex items-center justify-center gap-3 mt-8"><button id="refresh" class="px-4 py-2 text-white rounded-xl bg-neutral-900 hover:opacity-90">Refresh</button><button id="sound" class="px-4 py-2 text-white rounded-xl bg-emerald-600 hover:opacity-90">🔊 Enable sound</button><span class="text-xs text-neutral-500">auto-updates every 60s</span></div></section></main><footer class="border-t border-[var(--color-border)] bg-[var(--color-ink)] text-white"><div class="site-container pt-10 sm:pt-12"><div class="flex flex-col gap-2 border-b border-white/15 pb-6 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"><a href="/" aria-label="Go to homepage" class="text-lg font-semibold tracking-tight rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Simpleasyty</a><p class="text-sm leading-6 text-white/75">Enterprise data. Made simple.</p></div><nav aria-label="Footer navigation" class="grid grid-cols-2 gap-x-6 gap-y-9 py-8 sm:gap-x-8 lg:grid-cols-4 lg:py-10"><div class="min-w-0 break-words"><h2 class="text-xs font-semibold uppercase tracking-[.16em] text-white/65">Products</h2><ul class="mt-4 space-y-4"><li><a href="https://marketplace.atlassian.com/apps/1238229/simple-tables-for-confluence" target="_blank" rel="noopener noreferrer" aria-label="Simple Tables — Marketplace" class="text-sm font-semibold rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Simple Tables</a><div class="mt-1 flex flex-wrap items-center gap-x-1 gap-y-1 text-xs text-white/75"><a href="/simple-tables/docs/introduction/" aria-label="Simple Tables — Help Center" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Help Center</a><span aria-hidden="true" class="text-white/40">·</span><a href="https://simpleasyty-demo.atlassian.net/wiki/spaces/TABLEDEMO/overview" target="_blank" rel="noopener noreferrer" aria-label="Simple Tables — Demo" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Demo</a><span aria-hidden="true" class="text-white/40">·</span><a href="https://www.youtube.com/watch?v=CEPSLrklDmU&amp;list=PLCHpDQw8xQRw" target="_blank" rel="noopener noreferrer" aria-label="Simple Tables — Videos" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Videos</a></div></li><li><a href="https://marketplace.atlassian.com/apps/88109967/simple-metadata-for-confluence" target="_blank" rel="noopener noreferrer" aria-label="Simple Metadata — Marketplace" class="text-sm font-semibold rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Simple Metadata</a><div class="mt-1 flex flex-wrap items-center gap-x-1 gap-y-1 text-xs text-white/75"><a href="/simple-metadata/docs/introduction/" aria-label="Simple Metadata — Help Center" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Help Center</a><span aria-hidden="true" class="text-white/40">·</span><a href="https://simpleasyty-demo.atlassian.net/wiki/spaces/METADATADEMO/overview" target="_blank" rel="noopener noreferrer" aria-label="Simple Metadata — Demo" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Demo</a><span aria-hidden="true" class="text-white/40">·</span><a href="https://www.youtube.com/watch?v=HVt7EV3pweM&amp;list=PLdN8Z6sRQwzk" target="_blank" rel="noopener noreferrer" aria-label="Simple Metadata — Videos" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Videos</a></div></li><li><a href="https://marketplace.atlassian.com/apps/2712410056/simple-db-for-confluence" target="_blank" rel="noopener noreferrer" aria-label="Simple DB — Marketplace" class="text-sm font-semibold rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Simple DB</a><div class="mt-1 flex flex-wrap items-center gap-x-1 gap-y-1 text-xs text-white/75"><a href="/simple-db/docs/introduction/" aria-label="Simple DB — Help Center" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Help Center</a><span aria-hidden="true" class="text-white/40">·</span><a href="https://simpleasyty-demo.atlassian.net/wiki/spaces/SDLD/overview" target="_blank" rel="noopener noreferrer" aria-label="Simple DB — Demo" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Demo</a><span aria-hidden="true" class="text-white/40">·</span><a href="https://www.youtube.com/watch?v=clL7LJKZwzg" target="_blank" rel="noopener noreferrer" aria-label="Simple DB — Videos" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Videos</a></div></li></ul></div><div class="min-w-0 break-words"><h2 class="text-xs font-semibold uppercase tracking-[.16em] text-white/65">Help &amp; learning</h2><ul class="mt-4 space-y-3 text-sm leading-6 text-white/90"><li><a href="/guides/" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Guides</a></li><li><a href="/changelog/whats-new/" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">What&#39;s new</a></li><li><a href="/support/" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Contact support</a></li></ul></div><div class="min-w-0 break-words"><h2 class="text-xs font-semibold uppercase tracking-[.16em] text-white/65">Explore</h2><ul class="mt-4 space-y-3 text-sm leading-6 text-white/90"><li><a href="/compare/" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Compare apps</a></li><li><a href="/solutions/" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Use cases</a></li><li><a href="/simple-db/templates/" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Simple DB templates</a></li><li><a href="/pricing/" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Pricing &amp; licensing</a></li></ul></div><div class="min-w-0 break-words"><h2 class="text-xs font-semibold uppercase tracking-[.16em] text-white/65">Trust &amp; legal</h2><ul class="mt-4 space-y-3 text-sm leading-6 text-white/90"><li><a href="/trust-center/security/" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Security</a></li><li><a href="/trust-center/privacy/" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Privacy</a></li><li><a href="/trust-center/dpa/" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Data processing agreement</a></li><li><a href="/trust-center/terms/" class="rounded-sm transition-colors hover:text-white hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Terms of use</a></li></ul></div></nav></div><div class="border-t border-white/15"><div class="site-container flex flex-col gap-4 py-5 text-xs leading-5 text-white/70 sm:flex-row sm:items-center sm:justify-between"><span>© 2026 Simpleasyty · 1.11.0</span><div class="flex flex-wrap items-center gap-x-4 gap-y-3"><span>Confluence Cloud · Atlassian Forge</span></div></div></div></footer><script>
+      const root = document.getElementById('counter');
+      const DATA_URL = root?.dataset?.url;
+
+      const valueEl  = document.getElementById('value');
+      const deltaEl  = document.getElementById('delta');
+      const updatedEl= document.getElementById('updated');
+      const btn      = document.getElementById('refresh');
+      const sndBtn   = document.getElementById('sound');
+
+      // --- Audio setup (necesita gesto del usuario) ---
+      let audioCtx = null;
+      let soundEnabled = localStorage.getItem('counter:sound') === 'on';
+
+      function enableSound() {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        soundEnabled = true;
+        localStorage.setItem('counter:sound', 'on');
+        sndBtn.textContent = '🔈 Sound ON';
+      }
+
+      function disableSound() {
+        soundEnabled = false;
+        localStorage.setItem('counter:sound', 'off');
+        sndBtn.textContent = '🔇 Sound OFF';
+      }
+
+      function toggleSound() {
+        if (!soundEnabled) enableSound(); else disableSound();
+      }
+
+      // pequeño “ding”
+      function ding() {
+        if (!soundEnabled) return;
+        if (!audioCtx) return; // por si no se activó
+        const o = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        o.type = 'sine';
+        o.frequency.setValueAtTime(880, audioCtx.currentTime);
+        g.gain.setValueAtTime(0, audioCtx.currentTime);
+        g.gain.linearRampToValueAtTime(0.18, audioCtx.currentTime + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.35);
+        o.connect(g).connect(audioCtx.destination);
+        o.start();
+        o.stop(audioCtx.currentTime + 0.38);
+      }
+
+      // Estado previo para detectar incrementos
+      let last = Number(localStorage.getItem('counter:last') ?? 'NaN');
+
+      async function load() {
+        try {
+          const res = await fetch(`${DATA_URL}?t=${Date.now()}`, { cache: 'no-store' });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const json = await res.json();
+
+          const n = Number(json.installs ?? json.value ?? NaN);
+          valueEl.textContent = Number.isFinite(n) ? n.toLocaleString() : '—';
+
+          // Diferencia y sonido si sube
+          if (Number.isFinite(n) && Number.isFinite(last)) {
+            const diff = n - last;
+            if (diff > 0) {
+              deltaEl.textContent = `+${diff}`;
+              deltaEl.style.opacity = '1';
+              ding();
+              setTimeout(() => (deltaEl.style.opacity = '0'), 2000);
+            } else {
+              deltaEl.textContent = '';
+            }
+          }
+          if (Number.isFinite(n)) {
+            last = n;
+            localStorage.setItem('counter:last', String(n));
+          }
+
+          const ts = json.updated_at ? new Date(json.updated_at) : new Date();
+          updatedEl.textContent = 'Updated ' + ts.toLocaleString();
+        } catch (e) {
+          updatedEl.textContent = 'Error loading data';
+          console.error('Counter fetch failed. DATA_URL=', DATA_URL, e);
+        }
+      }
+
+      // UI init
+      sndBtn.addEventListener('click', toggleSound);
+      if (soundEnabled) sndBtn.textContent = '🔈 Sound ON';
+      btn.addEventListener('click', load);
+
+      // Primer gesture recomendado para “desbloquear” audio
+      window.addEventListener('click', () => { if (!audioCtx && soundEnabled) enableSound(); }, { once: true });
+
+      load();
+      setInterval(load, 60000); // puedes subir a 5m si te encaja con el cron
+    </script></body></html>

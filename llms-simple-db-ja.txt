@@ -1,0 +1,62 @@
+# Simple DB
+
+## デモ・動画ガイド
+
+- [Simple DB — Confluence デモ](https://simpleasyty-demo.atlassian.net/wiki/spaces/SDLD/overview): SQL の手順と既存のライブダッシュボードへのリンクを含む、公開サンプルスペースです。
+- [Simple DB — 製品紹介動画](https://www.youtube.com/watch?v=clL7LJKZwzg)
+
+- [SQL 結果から KPI ボードを作る](https://simpleasyty.com/ja/guides/build-kpi-dashboard-in-confluence/): 既知の数値を Metrics タイルにし、目標と比較方向を設定して、結果行の解釈まで確認します。
+- [SQL 結果から再利用できるチャートを作る](https://simpleasyty.com/ja/guides/create-charts-from-sql/): チャート候補を比較し、プレビューの元データを確かめて、Confluence ページで使うビューを保存します。
+- [Confluence で最初の SQL ダッシュボードを作る](https://simpleasyty.com/ja/guides/create-sql-dashboard-in-confluence/): 4 件の練習データを作り、パラメーター付きクエリとテーブルビューを保存してマクロへ埋め込みます。
+- [公開 Confluence ページで SQL 結果を共有する](https://simpleasyty.com/ja/guides/publish-sql-results-on-public-pages/): 公開する列を明示し、マクロの公開読み取りを有効にして、ログアウト・ログイン両方の閲覧を確認します。
+- [データベースオブジェクトへのアクセスを管理 — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/access-control/): テーブル、ビュー、クエリ、プロジェクトの読み取りと変更を管理します。
+- [アクセスと共有 — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/access/): Simple DB データを共有する前に、アプリへのアクセスとオブジェクトの制限を確認します。
+- [アプリのアクセスとデータベースを管理する — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/administration/): サイト管理、アプリへのアクセス、オブジェクトの Read・Write・Admin を区別します。
+- [容量、制限、測定されたパフォーマンス — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/capacity-and-performance/): 確認済みの Forge 制限、アプリの保護上限、SQL インポートの測定結果に基づき Simple DB の負荷を計画します。
+- [カードビューを設定 — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/card-results/): クエリ行を読みやすいカードまたはリストとして Confluence ページに表示します。
+- [チャートのデータ、計算、フィルター — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/chart-data/): 入れ子のグループ、日付単位、数値範囲、計算、フィルター、上位 N 件でチャートのデータを作ります。集計元の行と照らし合わせて確認できます。
+- [Suggested Charts の実践例 — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/chart-examples/): 小さな SQL データセットから、売上推移、カテゴリのランキング、構成比、分布、散布図を作ります。
+- [SQL の結果をチャートにする — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/chart-results/): クエリ結果を再利用できるチャートに変換します。Suggested Charts から始め、データと表示を調整し、Confluence ページでビューを共有できます。
+- [チャートのスタイルと読み方 — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/chart-style/): タイトル、ラベル、色、軸、数値書式でチャートをわかりやすくします。凡例、欠損値、描画上の制限が表示にどう影響するかを説明します。
+- [チャート形式と列の割り当て — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/chart-types/): 10種類の表示からデータに適した形式を選び、軸、値、分割、リングを割り当てます。Auto と修正ガイドを使って結果を整えられます。
+- [列の表示とフィールド形式を設定する — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/column-display/): SQL の列型を変更せず、テキスト、数値、日付、真偽値、ステータス、Atlassian 参照を表示します。
+- [データ所在地 — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/data-residency/): アプリデータの保存先、管理者が確認できる項目、別途評価が必要な範囲を把握します。
+- [テーブル、ビュー、クエリ — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/database-objects/): Simple DB カタログのオブジェクトとその使い方を説明します。
+- [Forge での保存 — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/forge-storage/): Simple DB が Forge SQL、Forge KVS、ブラウザーに保存するものと、ページマクロやエクスポートに含まれるものを確認します。
+- [値をインライン表示 — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/inline-values/): クエリまたはテーブルの単一値を Confluence ページ本文に表示します。
+- [Simple DB for Confluence をインストール — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/install/): Atlassian Marketplace から Simple DB をインストールし、SQL ワークスペースを開きます。
+- [Simple DB for Confluence の概要 — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/introduction/): Atlassian Forge にリレーショナルデータを作成し、SQL の結果を Confluence コンテンツとして活用します。
+- [Confluence に Simple DB マクロを追加 — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/macros/): クエリ結果または単一のライブ値を Confluence ページに埋め込みます。
+- [データベースオブジェクトを複製・改名・削除する — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/manage-objects/): オブジェクトブラウザーからテーブル、SQL ビュー、保存済みクエリを管理します。
+- [KPI・メトリクスビューを設定 — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/metric-results/): SQL の結果を、目標、進捗バー、ゲージ付きの KPI タイルで表示します。
+- [バックグラウンド処理 — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/processes/): 長い SQL 実行やテンプレート処理をバックグラウンドで進めながら作業を続けます。
+- [プロジェクトとオブジェクトアクセス — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/projects/): 関連するデータベースオブジェクトをまとめ、SQL Studio ブラウザーを絞り込みます。
+- [公開ページで読み取り専用の結果を公開する — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/public-pages/): 匿名でのマクロ閲覧を明示的に許可し、公開する SQL データを限定します。
+- [クイックスタート — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/quick-start/): テーブルを作成し、クエリを実行して結果を Confluence ページに追加します。
+- [再利用する結果ビューを作成・管理する — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/result-views/): プレビュー、表示、列を設定し、テーブルやクエリに便利な表示を保存します。
+- [Atlassian 上で動作 — Simple DB — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/runs-on-atlassian/): Simple DB の Atlassian Forge 上での処理と保存、およびインストール前の確認事項について説明します。
+- [SQL を作成して実行 — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/sql-editor/): SQL エディターとガイド付きビルダーで Forge SQL を使います。
+- [SQL とデータのインポート・エクスポート — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/sql-import-export/): 互換性のある SQL スクリプトを Studio に読み込み、SQL テキストやクエリ結果を出力します。
+- [名前付き SQL パラメーターを使う — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/sql-parameters/): 保存済みクエリに名前付き値を追加し、Studio または Confluence マクロでバインドします。
+- [SQL Studio を使う — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/sql-studio/): データベースオブジェクトを参照し、SQL を編集してクエリ結果を確認します。
+- [データベースの信頼性と SQL の制限 — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/storage-and-limits/): Atlassian が管理するデータベースの分離、バックアップ、インストールごとの上限を確認します。
+- [Studio のテーブルとクエリ — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/studio/): オブジェクトを探し、SQL を実行して、便利なクエリを保存します。
+- [Suggested Charts：チャートの提案 — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/suggested-charts/): クエリ結果から役立つ問いを見つけます。Suggested Charts はグループ化、計算、チャートをまとめて提案し、ライブプレビューを調整して保存できます。
+- [テーブルのプロパティを確認・変更する — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/table-properties/): General、Columns、Constraints、Indexes、DDL、Restrictions と必要な権限を確認します。
+- [テーブル表示を設定する — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/table-results/): 使い慣れたテーブル操作で SQL の結果を検索、絞り込み、グループ化、書式設定、編集します。
+- [テンプレートを使う — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/templates/): Templates ギャラリーから初期データモデルとサンプル SQL をインストールします。
+- [クエリとページマクロのトラブルシューティング — Simple DB for Confluence — Simpleasyty](https://simpleasyty.com/ja/simple-db/docs/troubleshooting/): カタログ、SQL、アクセス、埋め込み結果に関する一般的な問題を解決します。
+- [Simple DB テンプレート | Simpleasyty](https://simpleasyty.com/ja/simple-db/templates/): Simple DB の公開カタログに含まれる9つの利用者向けテンプレートを紹介します。インストール前にモデルと SQL を確認できます。
+- [Codegeist 2026 — Project Horizon のリリース準備 — Simple DB | Simpleasyty](https://simpleasyty.com/ja/simple-db/templates/codegeist-2026-horizon/): 確認項目、証拠、承認を結び付け、リリース準備をレビューします。
+- [Confluence コメントシステム — Simple DB | Simpleasyty](https://simpleasyty.com/ja/simple-db/templates/confluence-comments/): ページとスペースの識別子に関連付けた独自の SQL コメントデータを確認します。
+- [休暇・有給休暇管理 — Simple DB | Simpleasyty](https://simpleasyty.com/ja/simple-db/templates/leave-tracker/): 再利用できるクエリで休暇残高、申請、承認待ちを確認します。
+- [軽量 CRM — Simple DB | Simpleasyty](https://simpleasyty.com/ja/simple-db/templates/lightweight-crm/): 企業、連絡先、商談を関連付け、再利用できる SQL でパイプラインを集計します。
+- [Marvel サンプル — Simple DB | Simpleasyty](https://simpleasyty.com/ja/simple-db/templates/marvel/): ヒーロー、チーム、所属、能力のデータで SQL の結合と集計を練習します。
+- [商品カタログ — Simple DB | Simpleasyty](https://simpleasyty.com/ja/simple-db/templates/product-catalog/): 商品と価格表を管理し、有効な SKU やカテゴリ別の価格を確認します。
+- [プロジェクト・タスク管理 — Simple DB | Simpleasyty](https://simpleasyty.com/ja/simple-db/templates/project-board/): プロジェクトとタスクを関連付け、未完了作業や負荷、ステータスを確認します。
+- [地域別売上と VAT — Simple DB | Simpleasyty](https://simpleasyty.com/ja/simple-db/templates/regional-sales/): 地域別売上、商品収益、記録された VAT を一つのリレーショナルデータセットで分析します。
+- [Star Wars サンプル — Simple DB | Simpleasyty](https://simpleasyty.com/ja/simple-db/templates/star-wars/): 惑星、登場人物、映画、出演関係のテーブルでリレーショナル SQL を学びます。
+- [チーム名簿 — Simple DB | Simpleasyty](https://simpleasyty.com/ja/simple-db/templates/team-directory/): メンバー、チーム、所属情報を関連付け、Confluence 内で検索できる名簿を作成します。
+- [Confluence で使う CRM | Simpleasyty](https://simpleasyty.com/ja/solutions/crm-for-confluence/): Simple DB の Lightweight CRM テンプレートで、企業、連絡先、商談を関連付けます。
+- [Confluence の人事データベース | Simpleasyty](https://simpleasyty.com/ja/solutions/hr-databases-for-confluence/): 既存の Simple DB テンプレートで、チーム名簿や休暇管理のワークスペースを作成します。
+- [Confluence の SQL・リレーショナルデータベース | Simpleasyty](https://simpleasyty.com/ja/solutions/sql-database-for-confluence/): Atlassian Forge SQL にテーブルを作成し、Simple DB で再利用できるクエリ結果を共有します。
